@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  examples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run every example
+        run: |
+          set -e
+          for f in notes/*/example.py; do
+            echo "::group::$f"
+            python "$f"
+            echo "::endgroup::"
+          done
