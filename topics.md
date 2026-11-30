@@ -13,7 +13,7 @@ alternate: take the first unticked topic from the section with the fewest ticks
 - [ ] The sliding-window pattern (Algorithms)
 
 ## Data science
-- [ ] Mean vs median and why outliers matter (Statistics)
+- [x] Mean vs median and why outliers matter (Statistics)
 - [ ] Train/test split and data leakage (Machine learning)
 - [ ] Linear regression from scratch (Machine learning)
 - [ ] Gradient descent, step by step (Machine learning)
