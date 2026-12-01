@@ -20,7 +20,7 @@ alternate: take the first unticked topic from the section with the fewest ticks
 - [ ] Precision, recall and F1 (Machine learning)
 
 ## Software engineering
-- [ ] Unit testing with unittest (Testing)
+- [x] Unit testing with unittest (Testing)
 - [ ] Retries with exponential backoff (Reliability)
 - [ ] Rate limiting with a token bucket (Backend)
 - [ ] HTTP status codes that matter (Backend)

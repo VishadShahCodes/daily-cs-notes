@@ -24,6 +24,7 @@ Every example checks itself with `assert`s, and CI runs all of them on each push
 |---|---|---|---|
 | 001 | 2026-11-29 | [How hash maps work](notes/001-hash-maps/) | Data structures |
 | 002 | 2026-11-30 | [Mean vs median and why outliers matter](notes/002-mean-vs-median/) | Statistics |
+| 003 | 2026-12-01 | [Unit testing with unittest](notes/003-unit-testing-unittest/) | Testing |
 <!-- INDEX:END -->
 
 Upcoming topics are listed in [topics.md](topics.md).
