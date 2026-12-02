@@ -27,7 +27,7 @@ alternate: take the first unticked topic from the section with the fewest ticks
 - [ ] The strategy design pattern (Design)
 
 ## Data engineering and databases
-- [ ] SQL joins explained with sqlite3 (Databases)
+- [x] SQL joins explained with sqlite3 (Databases)
 - [ ] SQL window functions (Databases)
 - [ ] How a database index speeds up queries (Databases)
 - [ ] Transactions and ACID (Databases)
