@@ -34,7 +34,7 @@ alternate: take the first unticked topic from the section with the fewest ticks
 - [ ] Idempotent data pipelines (Data engineering)
 
 ## Cloud and systems
-- [ ] Object storage vs block storage (Cloud)
+- [x] Object storage vs block storage (Cloud)
 - [ ] Containers vs virtual machines (Cloud)
 - [ ] Load-balancing algorithms (Cloud)
 - [ ] The CAP theorem (Distributed systems)
